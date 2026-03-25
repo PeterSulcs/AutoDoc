@@ -1,0 +1,15 @@
+{
+  "projectName": "Example Docs",
+  "startUrls": ["https://example.com"],
+  "allowedHosts": ["example.com"],
+  "includePaths": ["/"],
+  "excludePaths": ["/logout", "/delete", "/billing/danger"],
+  "maxPages": 10,
+  "maxDepth": 2,
+  "viewports": [
+    { "name": "desktop", "width": 1440, "height": 1024 },
+    { "name": "mobile", "width": 390, "height": 844 }
+  ],
+  "authStatePath": null,
+  "waitUntil": "networkidle"
+}
